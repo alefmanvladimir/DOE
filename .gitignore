@@ -1,0 +1,17 @@
+# Intermediates — always regenerated, never committed
+.tmp/
+
+# Secrets & credentials
+.env
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
